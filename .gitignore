@@ -1,0 +1,14 @@
+# Executables
+*.exe
+
+# Object files
+*.o
+*.obj
+*.out
+
+# Visual Studio Code
+.vscode/
+
+# User data
+users.txt
+transactions.txt
